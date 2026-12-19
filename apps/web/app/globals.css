@@ -22,8 +22,12 @@
   --ring: #e8e2d0;
   --radius: 0.75rem;
   --surface: #0d0d10;
+  --surface-raised: #121216;
+  --border-strong: #34343b;
+  --subtle-foreground: #6c6c73;
   --platinum: #e8e2d0;
   --platinum-dim: rgba(232, 226, 208, 0.14);
+  --ease-swiss: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 @theme inline {
@@ -42,10 +46,17 @@
   --color-accent: var(--accent);
   --color-accent-foreground: var(--accent-foreground);
   --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
   --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
   --color-input: var(--input);
   --color-ring: var(--ring);
+  --color-surface: var(--surface);
+  --color-surface-raised: var(--surface-raised);
+  --color-subtle-foreground: var(--subtle-foreground);
   --color-platinum: var(--platinum);
+  --color-platinum-dim: var(--platinum-dim);
+  --ease-swiss: var(--ease-swiss);
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
@@ -67,6 +78,14 @@ body {
   color: var(--foreground);
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
+}
+
+@utility eyebrow {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
 }
 
 ::selection {

@@ -4,16 +4,19 @@ import { cva, type VariantProps } from "class-variance-authority";
 import { cn } from "@/lib/utils";
 
 const buttonVariants = cva(
-  "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-zinc-400 disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0",
+  "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/60 focus-visible:ring-offset-2 focus-visible:ring-offset-background disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0",
   {
     variants: {
       variant: {
-        default: "bg-[var(--platinum)] text-zinc-950 hover:bg-[#f0ead8]",
-        secondary: "bg-zinc-900 text-zinc-100 border border-zinc-800 hover:bg-zinc-800",
-        ghost: "hover:bg-zinc-900/80 text-zinc-200",
-        outline: "border border-zinc-700 bg-transparent text-zinc-100 hover:bg-zinc-900/70",
-        destructive: "bg-red-900/80 text-red-100 hover:bg-red-900",
-        link: "text-[var(--platinum)] underline-offset-4 hover:underline",
+        default: "bg-primary text-primary-foreground hover:bg-foreground",
+        secondary:
+          "border border-border bg-secondary text-secondary-foreground hover:bg-surface-raised hover:border-border-strong",
+        ghost: "text-foreground/85 hover:bg-accent hover:text-foreground",
+        outline:
+          "border border-border-strong bg-transparent text-foreground hover:bg-accent",
+        destructive:
+          "bg-destructive text-destructive-foreground hover:bg-destructive/85",
+        link: "text-primary underline-offset-4 hover:underline",
       },
       size: {
         default: "h-10 px-4 py-2",
